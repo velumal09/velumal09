@@ -9,6 +9,7 @@ This profile is where I build small tools for other SRE, platform and security e
 ## Projects
 
 <!--projects:start-->
+- **[resilience-lab](https://github.com/velumal09/resilience-lab)**: Browser chaos and failover simulator. Kill things, toggle retries, breakers, autoscaling and failover. [Demo](https://velumal09.github.io/resilience-lab/)
 - **[slo-budget](https://github.com/velumal09/slo-budget)**: SLO error-budget and multi-window burn-rate calculator. CLI plus browser calculator. [Demo](https://velumal09.github.io/slo-budget/)
 <!--projects:end-->
 
