@@ -9,7 +9,7 @@ This profile is where I build small tools for other SRE, platform and security e
 ## Projects
 
 <!--projects:start-->
-- **[resilience-lab](https://github.com/velumal09/resilience-lab)**: Learn SRE by breaking things: 67 incident scenarios with root causes, fixes, trade-offs and lessons. 30 runnable, a fix-it quiz and a sandbox. [Demo](https://velumal09.github.io/resilience-lab/)
+- **[resilience-lab](https://github.com/velumal09/resilience-lab)**: Learn SRE by breaking things: 112 incident scenarios and concepts with root causes, fixes, trade-offs and lessons. 56 runnable, a fix-it quiz and a sandbox. [Demo](https://velumal09.github.io/resilience-lab/)
 - **[slo-budget](https://github.com/velumal09/slo-budget)**: SLO error-budget and multi-window burn-rate calculator. CLI plus browser calculator. [Demo](https://velumal09.github.io/slo-budget/)
 <!--projects:end-->
 
